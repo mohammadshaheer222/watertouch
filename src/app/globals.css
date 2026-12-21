@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-dm-sans: "DM Sans";
+    --font-orbitron: "Orbitron";
+  }
+
+  html {
+    background-color: #f8fbfd;
+    color: #0b1320;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+  }
+
+  html.dark {
+    background-color: #000000;
+    color: #ffffff;
+  }
+
+  body {
+    font-family: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
+  }
+}
+
+.font-rive-hero,
+.font-display-condensed {
+  font-family: var(--font-orbitron), sans-serif;
+}
+
+@property --rive-prism-angle {
+  syntax: "<angle>";
+  inherits: true;
+  initial-value: 0deg;
+}
+
+@keyframes rive-prism-spin {
+  to {
+    --rive-prism-angle: 360deg;
+  }
+}
+
+.rive-prism-box {
+  --rive-prism-angle: 0deg;
+  animation: rive-prism-spin 6s linear infinite;
+}
+
+.rive-prism-border {
+  background: conic-gradient(
+    from var(--rive-prism-angle),
+    #f30058,
+    #ff483c,
+    #ffa41c,
+    #71ff19,
+    #19f2ff,
+    #3084ff,
+    #f30058
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-scroll-reverse {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0%, 0, 0);
+  }
+}
+
+.marquee-track-left {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll 75s linear infinite;
+}
+
+.marquee-track-right {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll-reverse 85s linear infinite;
+}
+
+.marquee-row:hover .marquee-track-left,
+.marquee-row:hover .marquee-track-right {
+  animation-play-state: paused;
+}
+
+@keyframes wt-step-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-wt-step-enter {
+  animation: wt-step-enter 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-wt-step-enter {
+    animation: none;
+  }
+}

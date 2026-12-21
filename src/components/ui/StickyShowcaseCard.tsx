@@ -15,7 +15,7 @@ export function StickyShowcaseCard({
 }: StickyShowcaseCardProps) {
   return (
     <article
-      className={`rounded-2xl p-4 sm:p-6 flex flex-col gap-3 sm:gap-5 origin-top bg-white shadow-lg dark:bg-[#0C0D12] dark:shadow-[0_-8px_20px_rgba(0,0,0,0.65)] transition-[transform,opacity] duration-200 ease-out lg:rounded-none lg:bg-transparent lg:dark:bg-transparent lg:p-0 lg:shadow-none lg:dark:shadow-none ${
+      className={`overflow-hidden rounded-2xl p-4 sm:p-6 flex flex-col gap-3 sm:gap-5 origin-top bg-white shadow-lg dark:bg-[#0C0D12] dark:shadow-[0_-8px_20px_rgba(0,0,0,0.65)] transition-[transform,opacity] duration-200 ease-out lg:overflow-visible lg:rounded-none lg:bg-transparent lg:dark:bg-transparent lg:p-0 lg:shadow-none lg:dark:shadow-none ${
         isActive
           ? "scale-100 opacity-100"
           : isPast

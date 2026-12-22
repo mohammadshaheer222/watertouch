@@ -17,7 +17,6 @@ export function OurClientsMarqueeSection() {
             lines={["TRUSTED BY", "OUR CLIENTS"]}
             as="h2"
             size="lg"
-            showDoodles
           />
         </div>
 

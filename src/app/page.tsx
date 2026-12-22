@@ -5,6 +5,7 @@ import { OurClientsMarqueeSection } from "@/components/sections/OurClientsMarque
 import { RiveHeroSection } from "@/components/sections/RiveHeroSection";
 import { WaterTouchProductsSection } from "@/components/sections/WaterTouchProductsSection";
 import { WaterTouchStickySection } from "@/components/sections/WaterTouchStickySection";
+import { WhatsAppFloatingButton } from "@/components/ui/WhatsAppFloatingButton";
 
 export default function HomePage() {
   return (
@@ -18,6 +19,7 @@ export default function HomePage() {
         <OurClientsMarqueeSection />
       </main>
       <FooterSection />
+      <WhatsAppFloatingButton />
     </div>
   );
 }

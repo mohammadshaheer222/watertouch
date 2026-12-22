@@ -10,6 +10,7 @@ export const WATERTOUCH_FOOTER = {
   email: "sales@watertouch.ae",
   phoneDisplay: "+971 56 220 2102",
   phoneHref: "tel:+971562202102",
+  whatsappHref: "https://wa.me/971562202102",
   copyright: "Copyright © 2025 Water Touch. All rights reserved.",
   quickLinksHeading: "QUICK LINKS",
   quickLinks: [

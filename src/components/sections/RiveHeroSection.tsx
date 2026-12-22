@@ -21,10 +21,10 @@ export function RiveHeroSection() {
   return (
     <section
       id="hero"
-      className="relative w-full bg-[#F8FBFD] text-[#0B1320] dark:bg-black dark:text-white overflow-hidden transition-colors duration-300"
+      className="relative w-full pt-16 bg-[#F8FBFD] text-[#0B1320] dark:bg-black dark:text-white overflow-hidden transition-colors duration-300"
     >
-      {/* Top Full-Bleed WaterTouch Hero Media + Theme Scrim Overlay */}
-      <div className="relative sm:absolute sm:top-0 sm:inset-x-0 h-[320px] sm:h-[82vh] sm:min-h-[580px] sm:max-h-[920px] z-0 overflow-hidden bg-slate-100 dark:bg-black">
+      {/* Top Full-Bleed WaterTouch Hero Media positioned cleanly below fixed header */}
+      <div className="relative sm:absolute sm:top-16 sm:inset-x-0 h-[300px] sm:h-[78vh] sm:min-h-[520px] sm:max-h-[840px] z-0 overflow-hidden bg-slate-100 dark:bg-black">
         {HERO_SCENES.map((scene, idx) => (
           <img
             key={scene.id}
@@ -44,7 +44,7 @@ export function RiveHeroSection() {
           className="dark:hidden absolute inset-0"
           style={{
             background:
-              "linear-gradient(180deg, rgba(248,251,253,0.14) 0%, rgba(248,251,253,0.03) 34%, rgba(248,251,253,0.78) 78%, #F8FBFD 100%)",
+              "linear-gradient(180deg, rgba(248,251,253,0) 0%, rgba(248,251,253,0) 42%, rgba(248,251,253,0.78) 80%, #F8FBFD 100%)",
           }}
         />
 
@@ -54,13 +54,13 @@ export function RiveHeroSection() {
           className="hidden dark:block absolute inset-0"
           style={{
             background:
-              "linear-gradient(180deg, rgba(0,0,0,0.42) 0%, rgba(0,0,0,0.04) 24%, rgba(0,0,0,0.08) 54%, rgba(0,0,0,0.78) 82%, #000000 100%)",
+              "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.04) 40%, rgba(0,0,0,0.78) 82%, #000000 100%)",
           }}
         />
       </div>
 
       {/* Desktop Spacer revealing top showcase photo above the rule & headline */}
-      <div className="hidden sm:block sm:h-[52vh] sm:min-h-[440px] max-h-[600px] pointer-events-none" />
+      <div className="hidden sm:block sm:h-[46vh] sm:min-h-[380px] max-h-[520px] pointer-events-none" />
 
       {/* Foreground Hero Content aligned to shared max-w-6xl */}
       <Container className="relative z-10 pt-4 sm:pt-0 pb-14 sm:pb-20">

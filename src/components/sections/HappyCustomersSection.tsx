@@ -10,7 +10,7 @@ export function HappyCustomersSection() {
   return (
     <section id="happy-customers" aria-label={HAPPY_CUSTOMER_EYEBROW}>
       <Container>
-        <div className="overflow-hidden grid grid-cols-1 md:grid-cols-3 bg-white shadow-[0_12px_30px_rgba(15,23,42,0.06)] dark:bg-[#0A0A0C] dark:bg-gradient-to-b dark:from-[#151518] dark:to-[#0A0A0C] dark:shadow-none rounded-xl py-4 transition-colors duration-300">
+        <div className="grid grid-cols-1 md:grid-cols-3 bg-white shadow-[0_12px_30px_rgba(15,23,42,0.06)] dark:bg-gradient-to-b dark:from-[#151518] dark:to-[#0A0A0C] dark:shadow-none rounded-xl py-4 transition-colors duration-300">
           {WATERTOUCH_HAPPY_STATS.map((stat) => (
             <StatCounterColumn key={stat.id} stat={stat} />
           ))}

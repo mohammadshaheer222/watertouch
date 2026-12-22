@@ -11,7 +11,7 @@ interface MinimalProductCardProps {
  */
 export function MinimalProductCard({ product }: MinimalProductCardProps) {
   return (
-    <article className="overflow-hidden bg-white shadow-[0_12px_30px_rgba(15,23,42,0.06)] hover:shadow-[0_16px_36px_-10px_rgba(27,158,176,0.22)] dark:bg-[#0A0A0C] dark:bg-gradient-to-b dark:from-[#151518] dark:via-[#0E0E11] dark:to-[#0A0A0C] dark:shadow-[0_14px_34px_rgba(0,0,0,0.5)] dark:hover:shadow-[0_16px_38px_-10px_rgba(27,158,176,0.28)] px-6 py-7 flex flex-col items-center justify-between rounded-xl transition-all duration-300 hover:-translate-y-1">
+    <article className="bg-white shadow-[0_12px_30px_rgba(15,23,42,0.06)] hover:shadow-[0_16px_36px_-10px_rgba(27,158,176,0.22)] dark:bg-gradient-to-b dark:from-[#151518] dark:via-[#0E0E11] dark:to-[#0A0A0C] dark:shadow-[0_14px_34px_rgba(0,0,0,0.5)] dark:hover:shadow-[0_16px_38px_-10px_rgba(27,158,176,0.28)] px-6 py-7 flex flex-col items-center justify-between rounded-xl transition-all duration-300 hover:-translate-y-1">
       {/* Centered WaterTouch Product Image */}
       <a
         href={product.href}
